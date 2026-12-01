@@ -44,3 +44,8 @@ train:
   weight_decay: 0.0001
   backbone: "efficientnet_b0" # Architecture initiale
   pretrained: true
+
+s3:
+  bucket_name: "skin-disease-detection" 
+  raw_prefix: "data/raw" 
+  processed_prefix: "data/processed"
