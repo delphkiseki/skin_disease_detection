@@ -46,6 +46,6 @@ train:
   pretrained: true
 
 s3:
-  bucket_name: "skin-disease-detection" 
+  bucket_name: "skin-disease-detection-project" 
   raw_prefix: "data/raw" 
   processed_prefix: "data/processed"

@@ -1,8 +1,17 @@
-# Données lourdes et checkpoints
-data/
+# Données lourdes
+/data/
+/models/checkpoints/
 *.h5
 *.pth
+*.pt
 *.onnx
+*.zip
+*.part
+
+# Secrets
+.env
+.aws/
+credentials
 
 # Environnement Python et caches
 __pycache__/
@@ -10,7 +19,6 @@ __pycache__/
 .venv/
 venv/
 
-# Notebooks & Onyxia
+# Notebooks & divers
 .ipynb_checkpoints/
 .DS_Store
-EOT
